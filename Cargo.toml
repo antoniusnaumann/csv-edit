@@ -1,0 +1,15 @@
+[package]
+name = "csv-edit"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "csv"
+path = "src/main.rs"
+
+[dependencies]
+crossterm = "0.29"
+csv = "1.4"
+tempfile = "3"
+unicode-segmentation = "1.13"
+unicode-width = "0.2"
